@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&section=header&text=Whisper%20Themes&fontSize=64&fontColor=FFFFFF&fontAlignY=36&desc=%D1%82%D0%B5%D0%BC%D1%8B%20%D0%BE%D1%84%D0%BE%D1%80%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B4%D0%BB%D1%8F%20Whisper%20Music&descSize=18&descAlignY=58&descAlign=50&animation=fadeIn&color=0:1A0B2E,45:6D3FB8,80:C04BD8,100:F472B6" width="100%" alt="Whisper Themes"/>
+<img src="https://raw.githubusercontent.com/Whisper-Music/whisper-yandexmusic/main/docs/readme/header-themes.svg" width="100%" alt="Whisper Themes"/>
 
-<a href="index.json"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FWhisper-Music%2Fwhisper-themes%2Fmain%2Findex.json&query=%24.themes.length&label=%D1%82%D0%B5%D0%BC&style=for-the-badge&labelColor=1A0B2E&color=C04BD8" alt="тем"/></a>
-<img src="https://img.shields.io/badge/%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82-.wmt-6D3FB8?style=for-the-badge&labelColor=1A0B2E" alt="формат .wmt"/>
-<a href="https://github.com/Whisper-Music/YandexMusic-WhisperEdition/releases/latest"><img src="https://img.shields.io/badge/%E2%AC%87%20%20%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20Whisper%20Music-F472B6?style=for-the-badge&labelColor=1A0B2E" alt="Скачать Whisper Music"/></a>
+<a href="index.json"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FWhisper-Music%2Fwhisper-themes%2Fmain%2Findex.json&query=%24.themes.length&label=%D1%82%D0%B5%D0%BC&style=for-the-badge&labelColor=000000&color=222222" alt="тем"/></a>
+<img src="https://img.shields.io/badge/%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82-.wmt-232424?style=for-the-badge&labelColor=000000" alt="формат .wmt"/>
+<a href="https://github.com/Whisper-Music/YandexMusic-WhisperEdition/releases/latest"><img src="https://img.shields.io/badge/%E2%AC%87%20%20%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20Whisper%20Music-FFFFFF?style=for-the-badge&labelColor=000000" alt="Скачать Whisper Music"/></a>
 
 <br><br>
 
@@ -15,7 +15,7 @@
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:6D3FB8,50:C04BD8,100:F472B6" width="100%"/>
+<img src="https://raw.githubusercontent.com/Whisper-Music/whisper-yandexmusic/main/docs/readme/divider.svg" width="100%"/>
 
 <h3 align="center">💜 Как поставить</h3>
 
@@ -31,7 +31,7 @@
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:6D3FB8,50:C04BD8,100:F472B6" width="100%"/>
+<img src="https://raw.githubusercontent.com/Whisper-Music/whisper-yandexmusic/main/docs/readme/divider.svg" width="100%"/>
 
 <h3 align="center">✨ Темы Whisper Music</h3>
 
@@ -80,7 +80,7 @@
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:6D3FB8,50:C04BD8,100:F472B6" width="100%"/>
+<img src="https://raw.githubusercontent.com/Whisper-Music/whisper-yandexmusic/main/docs/readme/divider.svg" width="100%"/>
 
 <h3 align="center">🛠️ Для авторов тем</h3>
 
@@ -139,4 +139,4 @@ assets/cards/<id>.webp       карточки для этого README (скру
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:1A0B2E,45:6D3FB8,80:C04BD8,100:F472B6" width="100%"/>
+<img src="https://raw.githubusercontent.com/Whisper-Music/whisper-yandexmusic/main/docs/readme/footer.svg" width="100%"/>
