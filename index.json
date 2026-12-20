@@ -36,6 +36,19 @@
       ]
     },
     {
+      "id": "balagan",
+      "category": "whisper",
+      "name": "Балаган",
+      "author": "Whisper Music",
+      "description": "Мрачный заброшенный цирк: мигающая гирлянда, качающаяся трапеция, глаза в темноте, сцена из ламп и вымпел вместо боковой панели",
+      "version": "1.2",
+      "base": "neon",
+      "file": "themes/whisper/balagan.wmt",
+      "preview": "previews/whisper/balagan.jpg",
+      "size": 584520,
+      "tags": []
+    },
+    {
       "id": "cathedral",
       "category": "whisper",
       "name": "Готика",
@@ -97,6 +110,19 @@
         "синяя",
         "звёзды"
       ]
+    },
+    {
+      "id": "pixel-quest",
+      "category": "whisper",
+      "name": "Пиксель",
+      "author": "Whisper Music",
+      "description": "Вечер в пиксельной игре: закат, параллакс-холмы, деревня и мельница, светлячки, меню с курсором ▶ и плеер-диалог",
+      "version": "2.2",
+      "base": "neon",
+      "file": "themes/whisper/pixel-quest.wmt",
+      "preview": "previews/whisper/pixel-quest.jpg",
+      "size": 74227,
+      "tags": []
     },
     {
       "id": "spetsnaz",
@@ -185,6 +211,19 @@
       ]
     },
     {
+      "id": "japan",
+      "category": "whisper",
+      "name": "Japan",
+      "author": "Whisper Music",
+      "description": "Японский рекламный разворот: бумага, курсивный заголовок, мелкий текст с разрядкой, печать-ханко, солнце в круге энсо и мазок туши",
+      "version": "1.5",
+      "base": "neon",
+      "file": "themes/whisper/japan.wmt",
+      "preview": "previews/whisper/japan.jpg",
+      "size": 522633,
+      "tags": []
+    },
+    {
       "id": "whisper-old",
       "category": "whisper",
       "name": "Whisper Old",
@@ -245,12 +284,12 @@
       "name": "Цикл",
       "author": "Whisper Music",
       "artist": "LAZZY2WICE",
-      "description": "Сепия, ржавчина и кардиограмма: в тишине всё выцветает и шумит, музыка возвращает цвет и пульс. «Моя волна» — глаз, меню — стальная плита. Есть мат",
-      "version": "1.3",
+      "description": "Чёрный бетон, сталь и кровь: рубленые заголовки, зубчатые края, кардиограмма, налитый кровью глаз. В тишине всё серое и шумит, музыка возвращает пульс. Есть мат",
+      "version": "2.0",
       "base": "neon",
       "file": "themes/artists/lazzy2wice.wmt",
       "preview": "previews/artists/lazzy2wice.jpg",
-      "size": 463582,
+      "size": 964301,
       "tags": [
         "тёмная",
         "сепия",
